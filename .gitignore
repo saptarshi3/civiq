@@ -1,0 +1,15 @@
+.next
+node_modules
+dist
+coverage
+.env
+.env.local
+.env.*.local
+uploads
+*.log
+__pycache__
+.pytest_cache
+.venv
+ml-service/artifacts
+ml-service/runs
+apps/api/prisma/migrations/dev.db

@@ -1,0 +1,47 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 222 34% 8%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 34% 8%;
+  --muted: 214 18% 92%;
+  --muted-foreground: 217 14% 42%;
+  --border: 214 18% 84%;
+  --primary: 168 75% 25%;
+  --primary-foreground: 0 0% 100%;
+  --destructive: 0 68% 44%;
+}
+
+.dark {
+  --background: 220 18% 8%;
+  --foreground: 210 18% 96%;
+  --card: 220 17% 11%;
+  --card-foreground: 210 18% 96%;
+  --muted: 218 14% 18%;
+  --muted-foreground: 217 12% 68%;
+  --border: 217 13% 22%;
+  --primary: 168 58% 42%;
+  --primary-foreground: 220 18% 8%;
+  --destructive: 0 60% 52%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+.leaflet-container {
+  min-height: 100%;
+  width: 100%;
+}
